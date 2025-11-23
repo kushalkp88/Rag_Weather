@@ -1,0 +1,10 @@
+openai>=1.9.0
+python-dotenv>=1.0.0
+requests>=2.28.0
+qdrant-client>=1.16.0
+langsmith>=0.4.46
+streamlit>=1.51.0
+PyPDF2>=3.0.0
+pytest>=7.0.0
+pytest-mock>=3.10.0
+tqdm>=4.0.0
